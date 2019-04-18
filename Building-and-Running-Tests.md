@@ -11,7 +11,7 @@ If not already done, the first step is to clone Hale repository and checkout `3.
 > git log -n 1 --oneline
   7078b32 Merge branch 'master' into release
 ```
-Then the next step is too build the necessary Hale maven artifacts, go to your hale checkout directory if not already done:
+Then the next step is to build the necessary Hale maven artifacts, go to your hale checkout directory if not already done:
 
 ```
 > mvn clean install -DskipTests -T4
