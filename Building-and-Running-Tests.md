@@ -20,7 +20,7 @@ Then the next step is too build the necessary Hale maven artifacts, go to your h
   3.5.0-SNAPSHOT  maven-metadata-local.xml
 ```
 
-Let's now build the Hale App-Schema plugin:
+Now, let's build the Hale App-Schema plugin:
 
 ```
 > git clone https://github.com/geosolutions-it/hale-appschema-plugin
@@ -28,3 +28,4 @@ Let's now build the Hale App-Schema plugin:
 > mvn clean install -DskipTests -T4
 ```
 
+As a final step we run the integration tests:
