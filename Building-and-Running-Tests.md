@@ -14,6 +14,8 @@ If not already done, the first step is to clone Hale repository and checkout `3.
 Then the next step is to build the necessary Hale maven artifacts, go to your hale checkout directory if not already done:
 
 ```
+> ./build.sh
+> ./build.sh installArtifacts
 > mvn clean install -DskipTests -T4
 
 > ls ~/.m2/repository/eu/esdihumboldt/rcp-parent
