@@ -1,6 +1,6 @@
 # Version 01.01 - Hale Studio 3.5.0
 
-If no already done, the first step is to clone Hale repository and checkout `3.5.0` tag:
+If not already done, the first step is to clone Hale repository and checkout `3.5.0` tag:
 
 ```
 > git clone https://github.com/halestudio/hale
